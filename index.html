@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Online | Jonathan Tolentino Pantoja</title>
+  <meta name="description" content="CV online de Jonathan Eusebio Tolentino Pantoja, Bachiller en Ingenieria de Sistemas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Inicio - Jonathan Tolentino">
+      <span class="brand-mark">
+        <img id="brandPhoto" alt="">
+        <span id="brandFallback">JT</span>
+      </span>
+      <span class="brand-copy">
+        <strong>Jonathan Tolentino</strong>
+        <small>Systems Engineer</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Navegacion principal">
+      <a href="#perfil">Perfil</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#practicas">Practicas</a>
+      <a href="#formacion">Formacion</a>
+      <a href="#competencias">Competencias</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__content">
+        <p class="eyebrow">Bachiller en Ingenieria de Sistemas</p>
+        <div class="hero-identity">
+          <div class="photo-shell photo-shell--hero">
+            <img class="profile-photo" id="profilePhoto" alt="Foto de perfil de Jonathan Tolentino">
+            <div class="avatar" id="avatarFallback" aria-hidden="true">JT</div>
+          </div>
+          <h1>Jonathan E. Tolentino Pantoja</h1>
+        </div>
+        <p class="hero__role">Tecnologia de informacion, datos, soporte operativo y mejora de procesos</p>
+        <p class="hero__summary">
+          Profesional proactivo con formacion en bases de datos, redes, programacion web y gestion de sistemas.
+          Actualmente iniciando tramite de titulacion, con experiencia en coordinacion logistica, soporte operativo
+          y aplicacion de tecnologia en entornos organizacionales exigentes.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#contacto">Contactarme</a>
+          <a class="button button--secondary" href="cv.pdf" download>Descargar CV PDF</a>
+        </div>
+      </div>
+
+      <aside class="profile-card" aria-label="Datos principales">
+        <div>
+          <p class="profile-card__label">Perfil disponible para</p>
+          <h2>Practicas, soporte TI, datos, procesos y proyectos tecnologicos</h2>
+        </div>
+        <ul class="quick-info">
+          <li><span>Ubicacion</span><strong>Huacho, Lima - Peru</strong></li>
+          <li><span>Email</span><strong>jonatantolentino.14.96@gmail.com</strong></li>
+          <li><span>Telefono</span><strong>+51 900 592 174</strong></li>
+          <li><span>LinkedIn</span><strong>jonathan-e-tolentino-pantoja</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="stats-band" aria-label="Resumen rapido">
+      <article>
+        <strong>414 h</strong>
+        <span>Practicas pre-profesionales</span>
+      </article>
+      <article>
+        <strong>20/20</strong>
+        <span>Notas en Power BI y SQL Server</span>
+      </article>
+      <article>
+        <strong>72 h</strong>
+        <span>Capacitacion tecnica certificada</span>
+      </article>
+      <article>
+        <strong>2025</strong>
+        <span>Bachiller y tramite de titulacion</span>
+      </article>
+    </section>
+
+    <section class="section" id="perfil">
+      <div class="section__heading">
+        <p class="eyebrow">Perfil profesional</p>
+        <h2>Base tecnica, criterio operativo y enfoque en mejora continua</h2>
+      </div>
+      <div class="about-grid">
+        <article class="panel panel--featured">
+          <h3>Resumen</h3>
+          <p>
+            Bachiller en Ingenieria de Sistemas con resolucion emitida y diploma en proceso de entrega.
+            Cuenta con conocimientos en bases de datos, redes, programacion web, Power BI, SQL Server y
+            soporte TIC. Destaca por organizacion, responsabilidad, comunicacion efectiva y orientacion al servicio.
+          </p>
+        </article>
+        <article class="panel">
+          <h3>Enfoque profesional</h3>
+          <div class="tags" id="focusList"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia">
+      <div class="section__heading">
+        <p class="eyebrow">Experiencia laboral</p>
+        <h2>Responsabilidades separadas por puesto y resultados</h2>
+      </div>
+      <div class="experience-grid" id="experienceList"></div>
+    </section>
+
+    <section class="section section--compact" id="practicas">
+      <div class="section__heading">
+        <p class="eyebrow">Practicas pre-profesionales</p>
+        <h2>Oficina de Tecnologia de la Informacion y Comunicacion</h2>
+      </div>
+      <div class="practice-card" id="practiceCard"></div>
+    </section>
+
+    <section class="section" id="formacion">
+      <div class="section__heading">
+        <p class="eyebrow">Formacion academica</p>
+        <h2>Estudios, cursos y certificaciones</h2>
+      </div>
+      <div class="card-grid" id="educationList"></div>
+    </section>
+
+    <section class="section accent-section" id="competencias">
+      <div class="section__heading">
+        <p class="eyebrow">Competencias</p>
+        <h2>Habilidades tecnicas y blandas organizadas por categoria</h2>
+      </div>
+      <div class="skills-layout" id="skillsGroups"></div>
+    </section>
+
+    <section class="section">
+      <div class="section__heading">
+        <p class="eyebrow">Datos complementarios</p>
+        <h2>Licencias y referencias laborales</h2>
+      </div>
+      <div class="two-column">
+        <article class="panel">
+          <h3>Licencias de conducir</h3>
+          <div class="tags" id="licenseList"></div>
+        </article>
+        <article class="panel">
+          <h3>Referencias</h3>
+          <div class="reference-list" id="referenceList"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>Listo para aportar en operaciones, tecnologia y datos</h2>
+          <p>
+            Disponible para oportunidades relacionadas con Ingenieria de Sistemas, soporte TIC,
+            analisis de datos, coordinacion operativa y proyectos de mejora.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:jonatantolentino.14.96@gmail.com">jonatantolentino.14.96@gmail.com</a>
+          <a href="tel:+51900592174">+51 900 592 174</a>
+          <a href="https://linkedin.com/in/jonathan-e-tolentino-pantoja-57a37b161/" target="_blank" rel="noreferrer">LinkedIn profesional</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Jonathan Eusebio Tolentino Pantoja</strong>
+      <span>Bachiller en Ingenieria de Sistemas</span>
+    </div>
+    <div>
+      <span>Huacho, Lima - Peru</span>
+      <span>Actualizado en <span id="currentYear"></span></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
